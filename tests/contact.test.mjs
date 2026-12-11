@@ -1,6 +1,15 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { validateContact, formatContact } from "../lib/contact.mjs";
+import { validateContact, formatContact, normalizeEmailEnv } from "../lib/contact.mjs";
+
+test("normalizes sender and recipient values pasted from env settings", () => {
+  assert.equal(normalizeEmailEnv("accalabs <onboarding@resend.dev>"), "onboarding@resend.dev");
+  assert.equal(normalizeEmailEnv(' "accalabs <hello@accalabs.com>" '), "hello@accalabs.com");
+  assert.equal(normalizeEmailEnv("onboarding@resend.dev"), "onboarding@resend.dev");
+  assert.equal(normalizeEmailEnv("accalabs onboarding@resend.dev"), "onboarding@resend.dev");
+  assert.equal(normalizeEmailEnv("not an email"), "");
+  assert.equal(normalizeEmailEnv(undefined), "");
+});
 
 test("validates and trims a contact request", () => {
   const result = validateContact({ name: " Test User ", email: "test@example.com", message: " Hello " });

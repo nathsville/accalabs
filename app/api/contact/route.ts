@@ -1,4 +1,4 @@
-import { formatContact, validateContact } from "../../../lib/contact.mjs";
+import { formatContact, normalizeEmailEnv, validateContact } from "../../../lib/contact.mjs";
 import { requestOrigin } from "../../../lib/request-origin";
 
 export const runtime = "nodejs";
@@ -40,11 +40,11 @@ export async function POST(request: Request) {
   if (!validated.ok) return reply({ ok: false, error: validated.error }, 400);
   if (validated.spam) return reply({ ok: true });
 
-  const key = process.env.RESEND_API_KEY;
-  const from = process.env.CONTACT_FROM;
-  const to = process.env.CONTACT_TO;
+  const key = process.env.RESEND_API_KEY?.trim();
+  const from = normalizeEmailEnv(process.env.CONTACT_FROM);
+  const to = normalizeEmailEnv(process.env.CONTACT_TO);
   if (!key || !from || !to) {
-    return reply({ ok: false, error: "Email delivery is not configured yet. No message was sent. Please contact triputraaditya04@gmail.com directly." }, 503);
+    return reply({ ok: false, error: "Email delivery is not configured correctly yet. No message was sent. Please contact triputraaditya04@gmail.com directly." }, 503);
   }
   try {
     const upstream = await fetch("https://api.resend.com/emails", {
