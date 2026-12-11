@@ -1,0 +1,47 @@
+/* Tinta Lontara: ink on warm paper; gold marks the work in motion. */
+.bar__logo b { font-weight: 800; color: var(--brand); }
+.bar__logo span { color: var(--ink); }
+.hero__claim .hero__mark { display: block; width: max-content; max-width: 100%; }
+.foot__mail { font-size: clamp(22px, 4.6vw, 70px); overflow-wrap: anywhere; }
+.foot__copy { max-width: 260px; }
+.reach__info dd, .reach__info a { overflow-wrap: anywhere; }
+.team__members { grid-template-columns: minmax(0, 540px); justify-content: center; }
+.member__photo { aspect-ratio: 9 / 10; }
+.member__photo img { object-fit: cover; }
+.availability { margin-top: 28px; max-width: 620px; color: var(--brand); }
+.who__name--a { left: var(--gutter); right: auto; }
+.personal-who-art { position: absolute; inset: 8% 0 0; display: grid; align-content: center; justify-content: center; font-weight: 800; font-size: clamp(90px, 24vw, 390px); letter-spacing: -.08em; color: var(--brand); line-height: .85; pointer-events: none; }
+.personal-who-art span { color: var(--hot); display: contents; }
+.personal-legal { padding: 170px var(--gutter) 120px; max-width: 1050px; margin: auto; }
+.personal-legal h1 { font-size: clamp(52px, 8vw, 112px); letter-spacing: -.06em; line-height: .95; margin: 0 0 70px; }
+.personal-legal h2 { font-size: clamp(25px, 3vw, 38px); margin: 60px 0 18px; letter-spacing: -.03em; line-height: 1.1; }
+.personal-legal p { max-width: 760px; font-size: 18px; line-height: 1.65; }
+.plan__price { font-size: clamp(24px, 2.45vw, 40px); letter-spacing: -.05em; }
+.plan__cost { flex-wrap: wrap; }
+.case-head__title { overflow-wrap: anywhere; min-width: 0; width: 100%; }
+.personal-who-art { color: var(--paper); }
+.brand-origin { max-width: 800px; margin: 64px 0 0 auto; }
+.brand-origin h2 { margin: 0 0 16px; color: var(--brand); font-size: clamp(26px, 3vw, 40px); font-weight: 700; line-height: 1.08; letter-spacing: -.035em; }
+.brand-origin p { max-width: 52ch; margin: 0; color: var(--ink); font-size: clamp(18px, 1.8vw, 24px); line-height: 1.5; }
+/* Gold is a trace, not small text on paper or white text on a gold button. */
+.outro__button, .ask__button, .plan__cta { background: var(--brand); color: var(--paper); box-shadow: none; }
+.outro__button:hover, .ask__button:hover, .plan__cta:hover { background: var(--ink); color: var(--paper); }
+.outro__button:focus-visible, .ask__button:focus-visible, .plan__cta:focus-visible { outline: 3px solid var(--hot); outline-offset: 5px; }
+.process__trail { stroke: var(--hot); filter: none; }
+.process__rider circle:first-child { fill: var(--hot); opacity: .22; }
+.process__rider circle:last-child { fill: var(--hot); filter: none; }
+.step.is-reached .step__dot { background: var(--hot); border-color: var(--hot); }
+.step.is-reached .step__dot:after { border-color: var(--hot); }
+.work__mark { color: var(--hot); }
+.decide__panel .decide__field.is-active { box-shadow: inset 3px 0 0 var(--hot); }
+@media (max-width: 760px) {
+  .hero__kicker { gap: 10px; }
+  .hero__kicker > span { max-width: 100%; }
+  .team__members { grid-template-columns: minmax(0, 1fr); }
+  .foot__mail { font-size: clamp(20px, 5.2vw, 38px); }
+  .foot__copy { max-width: none; }
+  .who__name--a { bottom: 23%; }
+  .personal-legal { padding-top: 140px; }
+  .plan__price { font-size: clamp(24px, 8vw, 32px); }
+  .case-head__title { font-size: clamp(32px, 9.5vw, 64px); }
+}

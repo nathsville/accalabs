@@ -1,0 +1,79 @@
+{
+  "verifiedAt": "2026-12-10",
+  "method": "Public GET and browser previews only. No credentials, form submissions, or protected data used.",
+  "projects": [
+    {
+      "slug": "superbie",
+      "title": "SuperBie",
+      "url": "https://superbie.site/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "lapor-pak-wali",
+      "title": "Lapor Pak Wali",
+      "url": "https://lapor-pak-wali.vercel.app/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "whistleblowing-system",
+      "title": "Whistleblowing System",
+      "url": "https://wbs.pareparekota.go.id/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "data-penduduk",
+      "title": "Data Penduduk Parepare",
+      "url": "https://datapenduduk.pareparekota.go.id/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "reital-coffee-territory",
+      "title": "Reital Coffee Territory",
+      "url": "https://reital-teritorry.vercel.app/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "servis-ac",
+      "title": "ServisAC",
+      "url": "https://service-ac-frontend.vercel.app/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "ruthless-matcha",
+      "title": "RUTHLESS Matcha",
+      "url": "https://rea4-olive.vercel.app/",
+      "repository": "https://github.com/nathsville/rea4",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "ruthless-obsidian-lab",
+      "title": "RUTHLESS Obsidian Lab",
+      "url": "https://ruthless-obsidian-lab.vercel.app/",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "ruthless-memory",
+      "title": "RUTHLESS Memory",
+      "url": "https://ruthless-memory.vercel.app/",
+      "repository": "https://github.com/nathsville/ruthless-memory",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    },
+    {
+      "slug": "ruthless-dashboard",
+      "title": "RUTHLESS Dashboard",
+      "url": "https://ruthless-dashboard-eight.vercel.app/",
+      "repository": "https://github.com/nathsville/ruthless-dashboard",
+      "ownership": "Supplied by portfolio owner; not independently established",
+      "completionDate": "Not supplied"
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "source": "https://sbwebdesign.ch",
+  "capturedAt": "2026-12-09T16:03:30.276Z",
+  "note": "Public shipped frontend. Original copyrights and third-party licenses remain applicable. Not original editable source.",
+  "files": [
+    {
+      "source": "https://sbwebdesign.ch/assets/0-B3oORP8u.jpg",
+      "file": "public/assets/0-B3oORP8u.jpg",
+      "bytes": 113619,
+      "sha256": "c77552deddb823843f1bc957b5188acc50ec7c9eae14e9c17a14f70e007aa9ca"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-BauFBYjm.jpg",
+      "file": "public/assets/0-BauFBYjm.jpg",
+      "bytes": 548014,
+      "sha256": "6771063a59fac31e9a3aebf0d77fce1411439105e41a347f9ed173eb7580ab5e"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-Bkj-UGgv.jpg",
+      "file": "public/assets/0-Bkj-UGgv.jpg",
+      "bytes": 135293,
+      "sha256": "52deb2ed81e6ac80333ce1ad829d14008eefc276a48d121e364c21dd8c6340e6"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-CIYHkjX2.jpg",
+      "file": "public/assets/0-CIYHkjX2.jpg",
+      "bytes": 160799,
+      "sha256": "c6e52592597d05eeb9a65498ea9f6c39a031ebdba26a202ee2725014e1e6161c"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-Cntpijt_.jpg",
+      "file": "public/assets/0-Cntpijt_.jpg",
+      "bytes": 248143,
+      "sha256": "51dc1493cfe2241c614d01b4a1a9f7a914e9437b1876059d0dbfff5cbb78f5b2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-KgwXlHKG.jpg",
+      "file": "public/assets/0-KgwXlHKG.jpg",
+      "bytes": 171826,
+      "sha256": "81f92a20595df2dc8a03235f164c8c20bc0eb0713f2b732360bfa3d7fec78eaa"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-qQIoyqHI.jpg",
+      "file": "public/assets/0-qQIoyqHI.jpg",
+      "bytes": 142261,
+      "sha256": "44c1cf576a77e63038f8f3c0fbc2cc15d28ea2668c298da91af7c74f4a291dc3"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/0-ZZw7cY9m.jpg",
+      "file": "public/assets/0-ZZw7cY9m.jpg",
+      "bytes": 127329,
+      "sha256": "7ba038b5fd5085b555ed4945f21eb5cf7650169855ed320d79b8f56909529f99"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-B0o2NSLf.jpg",
+      "file": "public/assets/1-B0o2NSLf.jpg",
+      "bytes": 238691,
+      "sha256": "083396b1c4aa874b95f12f435d14044378dce3888792a1c7e5b3fd4b7d89abb5"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-B4G2G4pp.jpg",
+      "file": "public/assets/1-B4G2G4pp.jpg",
+      "bytes": 211452,
+      "sha256": "7d8dfd1638eb1f7f37049e88eecc969cbc54c9e7c704f33d335ec1b768e76005"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-B6ahDVWr.jpg",
+      "file": "public/assets/1-B6ahDVWr.jpg",
+      "bytes": 288502,
+      "sha256": "b95f9566e924f7a7239065bd6405f957b66b33f28afb8c0f4071d5c55e99589d"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-CcoOD3R4.jpg",
+      "file": "public/assets/1-CcoOD3R4.jpg",
+      "bytes": 224578,
+      "sha256": "7de5d8c8f3dd758aa20c9b6a4732086f09a4ef8c7bbc118bd50f6963fc14c8b0"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-CnveoiAO.jpg",
+      "file": "public/assets/1-CnveoiAO.jpg",
+      "bytes": 191174,
+      "sha256": "cb4f30a3c8c8ba611f6e64832c311d49d7bfce869eed609de3c952a02f0a024c"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-D8RySVsZ.jpg",
+      "file": "public/assets/1-D8RySVsZ.jpg",
+      "bytes": 185350,
+      "sha256": "a6b435a9d4e93bba2588cea1b9f1d3828abde737c39f4dbe44190f46d2545497"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/1-h0FDCwYm.jpg",
+      "file": "public/assets/1-h0FDCwYm.jpg",
+      "bytes": 137030,
+      "sha256": "124115918ae71fd7134222787393108f867b695749a86b9cfadb5c353e2d3a90"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-BDBszCzP.jpg",
+      "file": "public/assets/2-BDBszCzP.jpg",
+      "bytes": 347501,
+      "sha256": "693c35c516eb9831f79c3cfeee739de58d6324b8af3beefb755051fb0371ca4e"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-BM4lmIhn.jpg",
+      "file": "public/assets/2-BM4lmIhn.jpg",
+      "bytes": 246564,
+      "sha256": "072c2fedc36e7b07370ec3a440e0521f4bed64e87c454ed1c46ce04995c0fc54"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-Bp5XOjSs.jpg",
+      "file": "public/assets/2-Bp5XOjSs.jpg",
+      "bytes": 107762,
+      "sha256": "56ed410d0d02c93750ba84e8f2c2dc394bd6b1c8f1ad5c298e0c425bbc6eac20"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-ByvIzO95.jpg",
+      "file": "public/assets/2-ByvIzO95.jpg",
+      "bytes": 169096,
+      "sha256": "3d54fc41f382690c654aa287f1e0c7bf8347f486ef12d3b67ef21dc177ec41cc"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-CNQu4bRM.jpg",
+      "file": "public/assets/2-CNQu4bRM.jpg",
+      "bytes": 135516,
+      "sha256": "cd6b6670b6b30bafc09786be9e8b3219b57125f31c3630cc2c85304b7ce99e18"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-EEt0OIPs.jpg",
+      "file": "public/assets/2-EEt0OIPs.jpg",
+      "bytes": 281854,
+      "sha256": "0363e82ae1a1515a4319b7f5a72e5099767a4f785cd74b0dd72ec6d8c9656f7f"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/2-TxTNbOib.jpg",
+      "file": "public/assets/2-TxTNbOib.jpg",
+      "bytes": 307212,
+      "sha256": "321403e7748e45a39a45164ae8122b94a8c098fe8921174339e9cc893a06adc3"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-BYBfS5DH.jpg",
+      "file": "public/assets/3-BYBfS5DH.jpg",
+      "bytes": 70284,
+      "sha256": "f9cdcc9cd4b03d8940b6d50f7115b2def9207530c2393746c7f6fea01335eb55"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-Ch2UeaaF.jpg",
+      "file": "public/assets/3-Ch2UeaaF.jpg",
+      "bytes": 299724,
+      "sha256": "0bfe7ee06d4e0672bea0334de4678535a76059c2767faf5f8b200108ce36a0bb"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-D5wepF6K.jpg",
+      "file": "public/assets/3-D5wepF6K.jpg",
+      "bytes": 104706,
+      "sha256": "01782e973f6ce0078f62c60cbb8d75fc3b80072ed1f210d1a6f0ab076cbf98e1"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-Dgeew9bE.jpg",
+      "file": "public/assets/3-Dgeew9bE.jpg",
+      "bytes": 72631,
+      "sha256": "ccf2e72365e8dbddb1baa6fbe0c0d1b84c2325f2c21ab49b4e4ed698f2472fc2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-DYembfOy.jpg",
+      "file": "public/assets/3-DYembfOy.jpg",
+      "bytes": 108296,
+      "sha256": "e8f83a8b95215d82c9ef94f4910b7aa8b8942d52f5b7e8451c20bb5e3c3cff07"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-JxH7X-Ge.jpg",
+      "file": "public/assets/3-JxH7X-Ge.jpg",
+      "bytes": 470676,
+      "sha256": "f6df873310aef4055345f3f36cd11f34a9fcfcbb28c902b30d3263b15aca97f8"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/3-TBkphf_t.jpg",
+      "file": "public/assets/3-TBkphf_t.jpg",
+      "bytes": 199258,
+      "sha256": "93ad50afaa584012a55f50060c09c4aa59908f65bde2829a01f3f24452cbc7dd"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-Brfiu3h_.jpg",
+      "file": "public/assets/4-Brfiu3h_.jpg",
+      "bytes": 174293,
+      "sha256": "6c43ce7fb98ee2278a0213c063b553bef5202407dcf02e179cd7ad3c75a2b28c"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-D0IGrHcX.jpg",
+      "file": "public/assets/4-D0IGrHcX.jpg",
+      "bytes": 126720,
+      "sha256": "e661e9b16c9ede246380531ae9b18520b33091e155712ed73fee7023f45928fa"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-DgdCLpeg.jpg",
+      "file": "public/assets/4-DgdCLpeg.jpg",
+      "bytes": 420793,
+      "sha256": "b876dfd06aea59f4ff99fd36efbac235c31e0866d941f1ae1a901f053325bce6"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-kn5aHMs9.jpg",
+      "file": "public/assets/4-kn5aHMs9.jpg",
+      "bytes": 108013,
+      "sha256": "64d141e05f5c2fdb12e15fea48999d51cd7a3127ba40dd1f95b0e378bcd4fa9c"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-OtqP0A1e.jpg",
+      "file": "public/assets/4-OtqP0A1e.jpg",
+      "bytes": 146529,
+      "sha256": "62d19701d67523ca62340479e86a3b911e5cf65b4268f490a351b0388516c37b"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-Tgb_I1g1.jpg",
+      "file": "public/assets/4-Tgb_I1g1.jpg",
+      "bytes": 153736,
+      "sha256": "39b2151b58ab77f6fdc8b1c768a95d9ff393ad604e67ec1e36f86dc50eb18ad6"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/4-Xmpq1BzM.jpg",
+      "file": "public/assets/4-Xmpq1BzM.jpg",
+      "bytes": 189399,
+      "sha256": "ebce654d62324a87da1eceefb1f4b8d2c7ae887e68e51f77492ecfb27e66a8ca"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-BGzl-DDW.jpg",
+      "file": "public/assets/5-BGzl-DDW.jpg",
+      "bytes": 138717,
+      "sha256": "21c080164ad64faeb1341ec274f2450f8afbf63c6e4b2ffabc1d94cb1161fc33"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-BH7kM2hk.jpg",
+      "file": "public/assets/5-BH7kM2hk.jpg",
+      "bytes": 65735,
+      "sha256": "a9bca874320645f3223d79e256fd2650acdc28bae02745420ac2a107ca16a380"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-CBBCoX-R.jpg",
+      "file": "public/assets/5-CBBCoX-R.jpg",
+      "bytes": 100941,
+      "sha256": "2fa6efa344fd3486ba82aafc6eb3a20e6035ea350bc402bd7681f21e7a77041b"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-CKYjJQEr.jpg",
+      "file": "public/assets/5-CKYjJQEr.jpg",
+      "bytes": 206002,
+      "sha256": "e56aa3096c09f2549ffa13055af4e8a98a5c599e0b8dbb45cd2813dc0638dc97"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-D38wKGin.jpg",
+      "file": "public/assets/5-D38wKGin.jpg",
+      "bytes": 374071,
+      "sha256": "7b859cccdaa230c4023b708960f28fde88b01fd8fedf3231b306c49d3a87a044"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-Sqo87rTP.jpg",
+      "file": "public/assets/5-Sqo87rTP.jpg",
+      "bytes": 176575,
+      "sha256": "e782cfda619596ae37afb87f783c570517a922327a000714433b14cef17db067"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/5-VVtIE-4g.jpg",
+      "file": "public/assets/5-VVtIE-4g.jpg",
+      "bytes": 118562,
+      "sha256": "7f2257b0a7f6028798531a795495200f50060211ee9be9f2829599291f1703ed"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/about-CHyoxTy5.js",
+      "file": "public/assets/about-CHyoxTy5.js",
+      "bytes": 9738,
+      "sha256": "8bea253991f961094d642a68bf25bc7c9a85a89edc591a2fe40fbb3b6f5d7261"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/about-vXP7Vtsu.css",
+      "file": "public/assets/about-vXP7Vtsu.css",
+      "bytes": 6712,
+      "sha256": "e5bdb2909569fd845f33867074bfe962ed925df0eb7b71ec640d53e1b7167954"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/ac-rent-Ch-HTK_i.jpg",
+      "file": "public/assets/ac-rent-Ch-HTK_i.jpg",
+      "bytes": 65368,
+      "sha256": "e77685ded0ce0f2eeee843eecc3a617825b0a6268a1912bbef461d7fc1c56669"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/apple-touch-icon-QqOW6BID.png",
+      "file": "public/assets/apple-touch-icon-QqOW6BID.png",
+      "bytes": 8261,
+      "sha256": "4996626e056e86d4f32cacefa9b5f5c1cea44d14c31e4bd07beb90c5e9ac8fe3"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/bricolage-grotesque-latin-ETsp9OP2.woff2",
+      "file": "public/assets/bricolage-grotesque-latin-ETsp9OP2.woff2",
+      "bytes": 131312,
+      "sha256": "9fee080fcc2d2e0ea8c7ce2a58abaa8ba1f40c6e603643327cd5eb6f07db06a8"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/bricolage-grotesque-latin-ext-Db1OveV6.woff2",
+      "file": "public/assets/bricolage-grotesque-latin-ext-Db1OveV6.woff2",
+      "bytes": 53648,
+      "sha256": "104b93499342ede4da68d37234be0e5229345f0be0b9509328f3071f5fb9e8c8"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/bricolage-grotesque-vietnamese-DDMssp9F.woff2",
+      "file": "public/assets/bricolage-grotesque-vietnamese-DDMssp9F.woff2",
+      "bytes": 22136,
+      "sha256": "e1ad6fe7e770fe1587aa9911742429d456cb3e9c83969fbd9d92315667c3c5b7"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/CodeHands-DLleNyrP.js",
+      "file": "public/assets/CodeHands-DLleNyrP.js",
+      "bytes": 24197,
+      "sha256": "bfe2d260b8a127ab0aef92372814e7170be43fa8eee993bb74f36bf4edfb2c87"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/contact-B5SVHJsu.js",
+      "file": "public/assets/contact-B5SVHJsu.js",
+      "bytes": 440,
+      "sha256": "f05bf17531b601faf5313416ef613dfbf066a66fd817e9da54728fcd9fe933b7"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/contact-BbO6csGi.js",
+      "file": "public/assets/contact-BbO6csGi.js",
+      "bytes": 3103,
+      "sha256": "fb3e524976370fc59ec6a905f3805abde044f514039673e410192093d56fd262"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/contact-BdePcFX9.css",
+      "file": "public/assets/contact-BdePcFX9.css",
+      "bytes": 4201,
+      "sha256": "3d254a0c311e00d918d7322f09e995ed935b764d8688c320d50ff0dfd9887a44"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/danke--8QWT4Ud.js",
+      "file": "public/assets/danke--8QWT4Ud.js",
+      "bytes": 1524,
+      "sha256": "38219b7fb9c261d36374aabbff272d5aaa9ef0c2b3606a7a0add6f9ada7fb20a"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/danke-BQnyl6OP.css",
+      "file": "public/assets/danke-BQnyl6OP.css",
+      "bytes": 1586,
+      "sha256": "e3dc6a2f854fa6300ae7292e14b41b00ca9dab231237b3a5da435c083fcc9349"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/favicon-BCNjsxM0.ico",
+      "file": "public/assets/favicon-BCNjsxM0.ico",
+      "bytes": 6086,
+      "sha256": "ea605846616f05c4e03fc7825ba3a1b8f2c7fccaa56cd8e949069e5c1573ba4b"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/fbg-qAnItKQr.jpg",
+      "file": "public/assets/fbg-qAnItKQr.jpg",
+      "bytes": 148181,
+      "sha256": "cd3593012f73fad76b64e358be8473d2b378c073212828588dee4311965cfd99"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/FluidCursor-DFP9KOz8.js",
+      "file": "public/assets/FluidCursor-DFP9KOz8.js",
+      "bytes": 8574,
+      "sha256": "b47d62166f2d5b0ede91ff262afe70422b0dd32639725a18ec38a8c08c006565"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/FluidField-OUYC5U1F.js",
+      "file": "public/assets/FluidField-OUYC5U1F.js",
+      "bytes": 3071,
+      "sha256": "e0cf4eab112d2650b7dc467273ae04753b693dbf090dcebf9fb6c0a858486bf2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/futureteam-BfLaU5t9.jpg",
+      "file": "public/assets/futureteam-BfLaU5t9.jpg",
+      "bytes": 47101,
+      "sha256": "855d1d3dc8897a575fcaec42bd2f1be0d296db3fd02b4baf8491f4bb032b66cc"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/grollimund-Tb1ki6l1.jpg",
+      "file": "public/assets/grollimund-Tb1ki6l1.jpg",
+      "bytes": 42544,
+      "sha256": "2c9b907e9a96f90da5df5c8df49c861010537b76dc1ce96cf3d6e3ae9cd0183f"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/HeroLiquid-Cq-L_oGu.js",
+      "file": "public/assets/HeroLiquid-Cq-L_oGu.js",
+      "bytes": 4795,
+      "sha256": "2759231750882f41c689ce579434868577edc0c573f341f2c5c13050e35a607d"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/icon-TeK45GSm.svg",
+      "file": "public/assets/icon-TeK45GSm.svg",
+      "bytes": 8058,
+      "sha256": "767f3e2f0c2fe760d35d794a0b61ad8e89b0a5d7650ee64278e9a9bfaffe28db"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/index-wfjLeD_c.js",
+      "file": "public/assets/index-wfjLeD_c.js",
+      "bytes": 19518,
+      "sha256": "acec93050d417f8f7e87dd2b906ffb150307d3ccf50881c21382b34b5c786311"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/jetbrains-mono-cyrillic-D2jMJ_bk.woff2",
+      "file": "public/assets/jetbrains-mono-cyrillic-D2jMJ_bk.woff2",
+      "bytes": 8892,
+      "sha256": "4995a9a43ac659ec32fcd8b463755cd6a07b31a6e6b3894a6a153b661cf490e2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/jetbrains-mono-cyrillic-ext-DSmy9zMK.woff2",
+      "file": "public/assets/jetbrains-mono-cyrillic-ext-DSmy9zMK.woff2",
+      "bytes": 1664,
+      "sha256": "9343de2ca5d9549f792e7962375af8efb0f320c7643bfd36c884b5a30e5c396f"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/jetbrains-mono-greek-D2nYnAec.woff2",
+      "file": "public/assets/jetbrains-mono-greek-D2nYnAec.woff2",
+      "bytes": 6800,
+      "sha256": "49c3da6c9a2b279b0f1f860f5cfb1f5dc38d88a5c7be9c9b1837bbc4e3db6111"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/jetbrains-mono-latin-Db4Uuiha.woff2",
+      "file": "public/assets/jetbrains-mono-latin-Db4Uuiha.woff2",
+      "bytes": 31340,
+      "sha256": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/jetbrains-mono-latin-ext-Bnd2h4Br.woff2",
+      "file": "public/assets/jetbrains-mono-latin-ext-Bnd2h4Br.woff2",
+      "bytes": 11596,
+      "sha256": "9c38cb2d0d2d93c1ee6e21fa78db76f13ea7e15e15cc64214c7ca89b6aaa35c4"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/jetbrains-mono-vietnamese-CNlsqbWb.woff2",
+      "file": "public/assets/jetbrains-mono-vietnamese-CNlsqbWb.woff2",
+      "bytes": 5872,
+      "sha256": "d44eb1936043a56038eb02dd70b243f379bef65783f94ec12f277550720411f1"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/julius-colour-DB_JyjSx.jpg",
+      "file": "public/assets/julius-colour-DB_JyjSx.jpg",
+      "bytes": 25972,
+      "sha256": "3f6ffdd55b0964488b268414e7891609e2e0320103e68d36634bff35588c6272"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/julius-Cs4oxmM4.avif",
+      "file": "public/assets/julius-Cs4oxmM4.avif",
+      "bytes": 24597,
+      "sha256": "51d8ea8d3fc8a362b5cf5302a132339d5142002517f6ddaeae2bd5ffb6b0f5a6"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/julius-mask-CCaWjaD3.png",
+      "file": "public/assets/julius-mask-CCaWjaD3.png",
+      "bytes": 4985,
+      "sha256": "ecc932f42401dad7cc3f1e5bbfc4f915f44a38fbae361d1bbbf770f9edf18139"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/kita-roessliriti-B-VOInPl.jpg",
+      "file": "public/assets/kita-roessliriti-B-VOInPl.jpg",
+      "bytes": 64502,
+      "sha256": "9ca78eaadf737b4a4047dacfc63cc5c4bed73b9ad986a854999d333d5d31dac3"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/kohler-CvjzbmP9.jpg",
+      "file": "public/assets/kohler-CvjzbmP9.jpg",
+      "bytes": 67030,
+      "sha256": "614ff2348c124f085daf4758533c930f698db3bc8f079e5d0cfc283b98555859"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/legal-CgX63cE5.css",
+      "file": "public/assets/legal-CgX63cE5.css",
+      "bytes": 2346,
+      "sha256": "f8a0a670b5419e52b01a0898475efdb6ae8d60465d84741104ee02f3cfb2de10"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/legal-DIJq6-zN.js",
+      "file": "public/assets/legal-DIJq6-zN.js",
+      "bytes": 89,
+      "sha256": "913ffbf98b7de835acf7fff821045d0a876387e34417c80e54f45cbba5c5a177"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/nico-colour-qldm1LFs.jpg",
+      "file": "public/assets/nico-colour-qldm1LFs.jpg",
+      "bytes": 25304,
+      "sha256": "40027c62137897322615037889773798050d078de89dcd1f664473e5c2328129"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/nico-mask-BZbRRjNM.png",
+      "file": "public/assets/nico-mask-BZbRRjNM.png",
+      "bytes": 5307,
+      "sha256": "d2afe2bf0f12d1f0590d70756a29cc87fb9a7373af6a065dd689cd2aa28e7faf"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/nico-QTjkE_iv.avif",
+      "file": "public/assets/nico-QTjkE_iv.avif",
+      "bytes": 24169,
+      "sha256": "0fb399d43cfb232cdf8095cf8257ea62ba116c4759e99e8d7c9ff4821e055905"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/ParticlePortraits-nA4jYpYC.js",
+      "file": "public/assets/ParticlePortraits-nA4jYpYC.js",
+      "bytes": 11174,
+      "sha256": "ba4fa9620170650d4ef716f8baea4fac5e8154c4e71f3a7c1a04f1f46b75af56"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/pricing-CU19GksI.css",
+      "file": "public/assets/pricing-CU19GksI.css",
+      "bytes": 3327,
+      "sha256": "8d5aa8f800edfd7d809bd280abee14058876a3986bf935c40a140fb1cbad66b1"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/pricing-Dbcah-Y7.js",
+      "file": "public/assets/pricing-Dbcah-Y7.js",
+      "bytes": 2798,
+      "sha256": "75ba0b12c9f80b1d39c90d46aabf3aa7bde2a1ba2fd4acca771adf7f2eb11a0f"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/pricing-DUq9C9lB.js",
+      "file": "public/assets/pricing-DUq9C9lB.js",
+      "bytes": 1237,
+      "sha256": "6ae4f8266913d8321c85caedd4270faa6292abf7262f38a3041f22eb68b03bf2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/project-Da7Z3d-D.css",
+      "file": "public/assets/project-Da7Z3d-D.css",
+      "bytes": 5082,
+      "sha256": "d02630a38f182e30868f418e00c1dfbc71b8542d59529007e56113665abb5b7c"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/project-Dkb2O3o-.js",
+      "file": "public/assets/project-Dkb2O3o-.js",
+      "bytes": 5848,
+      "sha256": "635b660f040e7044a1a7c8bd058f3161cec2e88c391f65f376f2815f7f4b8156"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/schwyzerbau-BlN0MZHq.jpg",
+      "file": "public/assets/schwyzerbau-BlN0MZHq.jpg",
+      "bytes": 89101,
+      "sha256": "61eb1fc6cdcab394097924a244123b44066fe9271907d4f700df69c03624b8a6"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/server-DZay9xPQ.avif",
+      "file": "public/assets/server-DZay9xPQ.avif",
+      "bytes": 31973,
+      "sha256": "0ec7cc50bd92a8b9a547093c99c93c7fc69127c2b7f5925d4abccc9acec7ca08"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/site-C8FXstBN.js",
+      "file": "public/assets/site-C8FXstBN.js",
+      "bytes": 180567,
+      "sha256": "a1a654e5aef6ae6b2f32d36aa165c90cefb12f7fb1ebee7776b5ecd682e0f9e2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/site-DHezAWGE.css",
+      "file": "public/assets/site-DHezAWGE.css",
+      "bytes": 31972,
+      "sha256": "32104a69f47c8e02d594e75a4715a85cb93a1aba3247d11336d5f08e4d36d432"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/team-BMtGKXPu.avif",
+      "file": "public/assets/team-BMtGKXPu.avif",
+      "bytes": 38899,
+      "sha256": "268dc8e71fc611b61426b4c9676c969f9d5f8cd424e24ca87e9fa90d11222adb"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/team-portrait-C5QziKVL.avif",
+      "file": "public/assets/team-portrait-C5QziKVL.avif",
+      "bytes": 63475,
+      "sha256": "e83db06dc34cdefbd3d490ff2dd312d526597c6ea23b33c82d8d39f37f7e15cf"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/three.module-BtuJTZoY.js",
+      "file": "public/assets/three.module-BtuJTZoY.js",
+      "bytes": 463963,
+      "sha256": "9624cb06611a47f5212dd13ff93e397bd7bcf3430ecb5dfab89f8e3ed3fd87d1"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/work-BE9lsMJ5.js",
+      "file": "public/assets/work-BE9lsMJ5.js",
+      "bytes": 28406,
+      "sha256": "e75d83c0f5936f1276e53ecd339e067e3a33d0a008e9c6a3efec464a5f6dfd53"
+    },
+    {
+      "source": "https://sbwebdesign.ch/assets/work-CnMlMfR2.css",
+      "file": "public/assets/work-CnMlMfR2.css",
+      "bytes": 2475,
+      "sha256": "76e9f6195549f75c3035cdcb9356d94821e1e67edba19f1632a0e4798a1b76e2"
+    },
+    {
+      "source": "https://sbwebdesign.ch/og.jpg",
+      "file": "public/og.jpg",
+      "bytes": 57278,
+      "sha256": "fe7431d0cdde8d3cca6b0f01cd1f626f7bae9a86620936fbf20affda70b73833"
+    },
+    {
+      "source": "https://sbwebdesign.ch/about",
+      "file": "reference/pages/about.html",
+      "bytes": 12760,
+      "sha256": "6771882fd7c097247dbc52d69f03486029c00dec02c2fc8d7106b017a56fc0cb"
+    },
+    {
+      "source": "https://sbwebdesign.ch/agb",
+      "file": "reference/pages/agb.html",
+      "bytes": 14037,
+      "sha256": "010e929311b29868483921d632bab7f3b159814a0f749c67f4ef212efb67b6ca"
+    },
+    {
+      "source": "https://sbwebdesign.ch/contact",
+      "file": "reference/pages/contact.html",
+      "bytes": 12481,
+      "sha256": "f5d57bf6e3389ccf10badf666c9352a57d5637f519c38686369eafbf5b0f160f"
+    },
+    {
+      "source": "https://sbwebdesign.ch/danke",
+      "file": "reference/pages/danke.html",
+      "bytes": 9066,
+      "sha256": "ae3379b017ac0f12cca1e0023ed49f4069337c0540bd70c4b1b05e0f29fe332b"
+    },
+    {
+      "source": "https://sbwebdesign.ch/datenschutz",
+      "file": "reference/pages/datenschutz.html",
+      "bytes": 14406,
+      "sha256": "10159971f170bf8f8e1b713a8c3f606a72e288e5d717be3a6ca2efb2631c926f"
+    },
+    {
+      "source": "https://sbwebdesign.ch/impressum",
+      "file": "reference/pages/impressum.html",
+      "bytes": 6348,
+      "sha256": "8fc5f4a46e9d04239a45f9073959bb1ac7cfcc1ede2cd177221581d15bef961d"
+    },
+    {
+      "source": "https://sbwebdesign.ch/",
+      "file": "reference/pages/index.html",
+      "bytes": 15802,
+      "sha256": "48d5707bdd4e7bfb5433b14294d4a0b5bbfb9f923c7e67971d6ce6f047f49835"
+    },
+    {
+      "source": "https://sbwebdesign.ch/pricing",
+      "file": "reference/pages/pricing.html",
+      "bytes": 10404,
+      "sha256": "4d56bad166f0c46cca6f50601bd16a6d0ff7857bfc3d54fc13f145757350b169"
+    },
+    {
+      "source": "https://sbwebdesign.ch/project?p=ac-rent-ag",
+      "file": "reference/pages/project.html",
+      "bytes": 11028,
+      "sha256": "1fde96f85c3c7f1f3d3c629bc9e115c1d237df71a7e39ef6b736349350ddd0b1"
+    },
+    {
+      "source": "https://sbwebdesign.ch/work",
+      "file": "reference/pages/work.html",
+      "bytes": 10128,
+      "sha256": "09226b5ce336f51c27b28881010ea53a7cb39be02fbc2efff0c703e36ef4ca9c"
+    }
+  ],
+  "failures": []
+}
