@@ -98,8 +98,9 @@ display name or stray whitespace are normalized to a bare address before sending
 Never place passwords or API keys in public content or browser JavaScript. Without
 delivery configuration, the form shows an English error, retains input, and sends
 nothing. It does not open an email draft to the reference studio. The API validates
-fields, bounds payloads, checks browser origin and includes a honeypot. Durable
-rate limiting/bot protection is still a launch task.
+fields, bounds payloads, checks browser origin and includes a honeypot. A live
+Vercel WAF rule limits `POST /api/contact` to five requests per IP per ten
+minutes; Vercel also applies platform-level DDoS and bot mitigation.
 
 ## Deploy to Vercel
 
@@ -115,8 +116,8 @@ included in Next.js file tracing for serverless deployment.
 Hobby is intended for personal, non-commercial use; Vercel directs freelancers and
 businesses to Pro ($20/month). Upgrade before using the site for active commercial
 work. A custom domain is optional and is the only expected paid item if kept on the
-free tiers. The site remains `noindex` until reference rights, final copy and
-production protections are reviewed.
+free tiers. The site remains `noindex` until reference rights and final copy are
+reviewed.
 
 ## Reference provenance and publication
 
@@ -140,6 +141,6 @@ public/commercial publication. The privacy and project terms describe this build
 and proposed scope; they are not professional legal advice or certification.
 
 Indexing remains disabled through `X-Robots-Tag` and `robots.txt` until publication
-rights, final copy, and durable abuse protection are reviewed. The site is deployed
-and contact delivery is live; those remaining items are deliberate launch gates,
-not missing deployment work.
+rights and final copy are reviewed. The site is deployed, contact delivery is live,
+and the contact endpoint has a WAF rate limit; the remaining items are deliberate
+launch gates, not missing deployment work.

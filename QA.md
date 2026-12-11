@@ -12,9 +12,13 @@
   were observed and are handled without reporting false success.
 - Production returns the English site with no leftover German source note. Build,
   TypeScript check, 19 unit/integrity tests and four HTTP smoke tests pass.
-- Still gated before promotion: durable contact-form rate limiting/bot protection,
-  reference-asset rights review, final copy/price approval, physical-device review,
-  and an optional custom-domain decision. Indexing remains disabled.
+- A Vercel WAF rate-limit rule is live for `POST /api/contact`: five requests per
+  IP per ten minutes (fixed window). The Vercel MCP connection could not write
+  firewall configuration (403), so the rule was staged and published through the
+  authenticated Vercel CLI. Platform DDoS and bot mitigation remain enabled.
+- Still gated before promotion: reference-asset rights review, final copy/price
+  approval, physical-device review, and an optional custom-domain decision.
+  Indexing remains disabled.
 
 ## Tinta Lontara pass — 11 December 2026
 
@@ -80,8 +84,8 @@ delivery configuration was changed by this palette pass.
   in the browser: English messages, preserved input, enabled retry, and no email
   sent or success redirect. Real delivery was subsequently verified in production.
 
-Still required before promotion: durable anti-abuse protection, rights review,
-final copy/price approval, physical device testing, and an optional custom domain.
+Still required before promotion: rights review, final copy/price approval, physical
+device testing, and an optional custom domain. Contact-form rate limiting is live.
 The production deployment is live; indexing remains deliberately disabled.
 
 ## Original baseline audit (before personalization)
@@ -116,8 +120,8 @@ The production deployment is live; indexing remains deliberately disabled.
   layout comparisons stable; it is not a frame-by-frame animation timing proof.
 - Full per-frame visual comparisons of every route, WebGL fallback on unsupported
   GPUs, and a real email delivery were not completed.
-- A Vercel production deployment is live, but the site remains `noindex`. Durable
-  bot protection, legal copy review and reference-asset rights still require review
+- A Vercel production deployment is live, but the site remains `noindex`. Legal
+  copy, reference-asset rights and physical-device checks still require review
   before promotion; the deployed state is not a claim that those gates are cleared.
 
 The original audit also used REA's controlled browser capture (evidence
