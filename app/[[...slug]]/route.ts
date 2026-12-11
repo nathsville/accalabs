@@ -18,7 +18,7 @@ export async function GET(
   const page = slug.length === 0 ? "index" : slug.length === 1 ? slug[0].replace(/\.html$/, "") : "";
 
   if (!pages.has(page)) {
-    return new Response("<!doctype html><html lang=\"en\"><meta name=\"viewport\" content=\"width=device-width\"><title>Not found</title><body style=\"background:#f3f0e7;color:#121212;font:20px system-ui;padding:10vw\"><h1>Page not found.</h1><a href=\"/\">Back to the homepage →</a></body></html>", {
+    return new Response("<!doctype html><html lang=\"en\"><meta name=\"viewport\" content=\"width=device-width\"><title>Not found</title><body style=\"background:#f4f0e6;color:#20251f;font:20px system-ui;padding:10vw\"><h1>Page not found.</h1><a href=\"/\">Back to the homepage →</a></body></html>", {
       status: 404,
       headers: { "Content-Type": "text/html; charset=utf-8" },
     });

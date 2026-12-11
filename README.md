@@ -79,29 +79,44 @@ official role, endorsement, employment, or access to resident/reporting records.
 Public availability does not independently establish authorship; project inclusion
 uses the portfolio owner's statements and public repository documentation.
 
-## Contact
+## Contact and delivery
 
 Public email: `triputraaditya04@gmail.com`. WhatsApp and social links are editable
-in the profile file. To enable actual form delivery, set server-side environment
-variables in Vercel or a local `.env.local`:
+in the profile file. Form delivery uses these server-side environment variables in
+Vercel or a local `.env.local`:
 
 - `RESEND_API_KEY`
-- `CONTACT_FROM`: sender on a Resend-verified domain
+- `CONTACT_FROM`: a bare address or `Name <address>`; the route extracts the address
 - `CONTACT_TO`: the recipient email (provided in `.env.example`)
 - `SITE_URL`: the production URL, without a trailing slash
+
+On Resend Free without a verified domain, use `onboarding@resend.dev` as the sender
+and set `CONTACT_TO` to the Resend account owner's email. Sending to any other
+recipient requires a verified domain. Environment values pasted with quotes, a
+display name or stray whitespace are normalized to a bare address before sending.
 
 Never place passwords or API keys in public content or browser JavaScript. Without
 delivery configuration, the form shows an English error, retains input, and sends
 nothing. It does not open an email draft to the reference studio. The API validates
-fields, bounds payloads, checks browser origin and includes a honeypot. Add durable
-rate limiting/bot protection before exposing paid email delivery publicly.
+fields, bounds payloads, checks browser origin and includes a honeypot. Durable
+rate limiting/bot protection is still a launch task.
 
 ## Deploy to Vercel
 
+Production: **https://accalabs.vercel.app** on the free **Vercel Hobby** plan, with
+**Resend Free** (3,000 emails/month, 100/day). A test submission was accepted by
+Resend with HTTP 200. No custom domain or paid plan is configured.
+
 Import this directory as a **Next.js** project. Use `npm run build` and the default
-Next.js output settings. Configure the above environment variables and test actual
-email delivery after deployment. No build-time reference fetch is required.
-The page templates are included in Next.js file tracing for serverless deployment.
+Next.js output settings. Configure the above environment variables and redeploy
+after changes. No build-time reference fetch is required. The page templates are
+included in Next.js file tracing for serverless deployment.
+
+Hobby is intended for personal, non-commercial use; Vercel directs freelancers and
+businesses to Pro ($20/month). Upgrade before using the site for active commercial
+work. A custom domain is optional and is the only expected paid item if kept on the
+free tiers. The site remains `noindex` until reference rights, final copy and
+production protections are reviewed.
 
 ## Reference provenance and publication
 
@@ -124,6 +139,7 @@ reference attribution, not a personal/company claim. Verify reuse permission bef
 public/commercial publication. The privacy and project terms describe this build
 and proposed scope; they are not professional legal advice or certification.
 
-Indexing remains disabled until publication rights, personal information, legal
-copy, production protections, and contact delivery have been reviewed. No Vercel
-deployment has been performed automatically.
+Indexing remains disabled through `X-Robots-Tag` and `robots.txt` until publication
+rights, final copy, and durable abuse protection are reviewed. The site is deployed
+and contact delivery is live; those remaining items are deliberate launch gates,
+not missing deployment work.

@@ -1,5 +1,21 @@
 # Verification
 
+## Production deployment — 11 December 2026
+
+- Live at **https://accalabs.vercel.app** from `main`, using Vercel Hobby and the
+  Resend Free tier. No custom domain or paid plan is configured.
+- Canonical and Open Graph URLs resolve to the production host. `X-Robots-Tag` and
+  `robots.txt` still block indexing intentionally.
+- Contact delivery was verified end to end: after normalizing a malformed
+  `CONTACT_FROM`, `POST /api/contact` returned **200** and Resend accepted the test
+  message. The earlier 503 (unconfigured) and 422 (invalid sender format) responses
+  were observed and are handled without reporting false success.
+- Production returns the English site with no leftover German source note. Build,
+  TypeScript check, 19 unit/integrity tests and four HTTP smoke tests pass.
+- Still gated before promotion: durable contact-form rate limiting/bot protection,
+  reference-asset rights review, final copy/price approval, physical-device review,
+  and an optional custom-domain decision. Indexing remains disabled.
+
 ## Tinta Lontara pass — 11 December 2026
 
 - Owner-selected identity applied to generated CSS, interactive app colors, hero
@@ -36,7 +52,7 @@ delivery configuration was changed by this palette pass.
   Local screenshots were captured without signing in, submitting reports, or
   accessing protected population/reporting records. Authorship uses the owner's
   statements, not an independent authorship investigation.
-- One cursor identity (`Tri`) replaces the two-person reference cast. Original
+- One cursor identity (`Aditya`) replaces the two-person reference cast. Original
   portraits and particle faces are replaced by an authored TPA identity graphic
   and a typographic About hero. No portrait photo was supplied.
 - Local production build and TypeScript check passed. Twelve unit/integrity/
@@ -62,11 +78,11 @@ delivery configuration was changed by this palette pass.
   selector parser is overridden to its patched version.
 - Personalized contact validation and the unconfigured-delivery path were tested
   in the browser: English messages, preserved input, enabled retry, and no email
-  sent or success redirect. A real delivery remains untested.
+  sent or success redirect. Real delivery was subsequently verified in production.
 
-Still required before launch: actual email provider credentials and delivery test,
-durable anti-abuse protection, rights review, final copy/price approval, physical
-device testing, and an actual Vercel deployment. Indexing remains disabled.
+Still required before promotion: durable anti-abuse protection, rights review,
+final copy/price approval, physical device testing, and an optional custom domain.
+The production deployment is live; indexing remains deliberately disabled.
 
 ## Original baseline audit (before personalization)
 
@@ -100,9 +116,9 @@ device testing, and an actual Vercel deployment. Indexing remains disabled.
   layout comparisons stable; it is not a frame-by-frame animation timing proof.
 - Full per-frame visual comparisons of every route, WebGL fallback on unsupported
   GPUs, and a real email delivery were not completed.
-- A Vercel build/deployment has not been performed. Local production build passes;
-  mail credentials, production bot protection, personal identity, legal copy and
-  asset rights still require review before a public launch.
+- A Vercel production deployment is live, but the site remains `noindex`. Durable
+  bot protection, legal copy review and reference-asset rights still require review
+  before promotion; the deployed state is not a claim that those gates are cleared.
 
 The original audit also used REA's controlled browser capture (evidence
 `ev_c5de58cac49c6a4d7f3289980e156153b9e9001a032ff85334cac183e44fb943`),
