@@ -61,6 +61,8 @@ test("adapted JavaScript remains syntactically valid", async () => {
   assert.ok(projectFile, "project module was generated");
   const project = await readFile(new URL(`../public/site/${projectFile}`, import.meta.url), "utf8");
   assert.match(project, /querySelector\('link\[rel="canonical"\]'\)/);
+  assert.match(project, /if \(!S\) \{/);
+  assert.doesNotMatch(project, /\["og:url", y\]/);
   assert.doesNotMatch(project, /eine Website|Ohne Baukasten|mit Liebe zum Detail/);
 });
 

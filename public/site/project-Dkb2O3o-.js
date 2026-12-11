@@ -14,10 +14,10 @@ let S = document.head.querySelector('link[rel="canonical"]');
 if (!S) {
     S = document.createElement("link");
     S.rel = "canonical";
+    S.href = y;
     document.head.append(S);
 }
-S.href = y;
-const M = [["og:url", y], ["og:title", document.title], ["og:description", h], ["twitter:title", document.title], ["twitter:description", h]];
+const M = [["og:title", document.title], ["og:description", h], ["twitter:title", document.title], ["twitter:description", h]];
 for (const [t, n] of M)
     document.querySelector(`meta[property="${t}"], meta[name="${t}"]`)?.setAttribute("content", n);
 if (!document.querySelector("meta[property=\"og:url\"]")) {

@@ -139,11 +139,15 @@ function personalizeModule(source, file) {
     return quote === '`' ? '`' + '${location.origin}' + suffix + '`' : `location.origin + ${JSON.stringify(suffix)}`;
   });
   if (file === "project-Dkb2O3o-.js") {
-    // The server renders one canonical tag. Update it instead of adding a duplicate.
+    // The server renders one canonical tag. Keep it authoritative and only
+    // create a fallback tag for an old page without one.
     output = output.replace(
       /const y = location\.origin \+ "\/project\?p=" \+ _\(e\), S = document\.createElement\("link"\);\s*S\.rel = "canonical";\s*S\.href = y;\s*document\.head\.append\(S\);/,
-      'const y = location.origin + "/project?p=" + _(e);\nlet S = document.head.querySelector(\'link[rel="canonical"]\');\nif (!S) {\n    S = document.createElement("link");\n    S.rel = "canonical";\n    document.head.append(S);\n}\nS.href = y;',
+      'const y = location.origin + "/project?p=" + _(e);\nlet S = document.head.querySelector(\'link[rel="canonical"]\');\nif (!S) {\n    S = document.createElement("link");\n    S.rel = "canonical";\n    S.href = y;\n    document.head.append(S);\n}',
     );
+    // Do not overwrite the server-rendered og:url either. The existing fallback
+    // below still creates one when the tag is absent.
+    output = output.replace('const M = [["og:url", y], ', "const M = [");
     output = output.replace(
       "eine Website, by hand gestaltet und gebaut von accalabs. Ohne Baukasten, ohne Vorlage, mit Liebe zum Detail.",
       "a website designed and built by accalabs, without a template, with attention to detail.",
