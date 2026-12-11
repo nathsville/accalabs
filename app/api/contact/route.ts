@@ -59,9 +59,14 @@ export async function POST(request: Request) {
       }),
       signal: AbortSignal.timeout(10000),
     });
-    if (!upstream.ok) return reply({ ok: false, error: "Your message could not be sent. Please try again later." }, 502);
+    if (!upstream.ok) {
+      const detail = await upstream.text().catch(() => "");
+      console.error("Contact delivery failed", upstream.status, detail.slice(0, 500));
+      return reply({ ok: false, error: "Your message could not be sent. Please try again later." }, 502);
+    }
     return reply({ ok: true });
-  } catch {
+  } catch (error) {
+    console.error("Contact delivery request failed", error instanceof Error ? error.message : error);
     return reply({ ok: false, error: "Your message could not be sent. Please try again later." }, 502);
   }
 }
