@@ -15,6 +15,7 @@ test("all routes return self-contained HTML", async () => {
     assert.doesNotMatch(html, /<iframe/);
     assert.match(html, /src="\/site\//);
     assert.match(html, /<html lang="en"/);
+    assert.match(html, /<meta name="google-site-verification" content="[^"]+">/);
     assert.match(html, /triputraaditya04@gmail.com/);
   }
 });

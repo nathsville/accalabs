@@ -12,6 +12,10 @@ const pages = new Set([
   "impressum", "datenschutz", "agb",
 ]);
 
+// Public Search Console URL-prefix token. Keeping it in the head preserves the
+// property verification across deployments.
+const GOOGLE_SITE_VERIFICATION = "B7r_Wkm39WXUOSBzseXuxTmL685xELueLvPn7pZUwik";
+
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, character => ({
   "&": "&amp;",
   "<": "&lt;",
@@ -44,6 +48,7 @@ export async function GET(
   if (page === "project" && !project) return notFound();
 
   let html = await readFile(path.join(process.cwd(), "content", "pages", `${page}.html`), "utf8");
+  html = html.replace("<head>", `<head>\n<meta name="google-site-verification" content="${GOOGLE_SITE_VERIFICATION}">`);
   const siteUrl = resolveSiteUrl(requestOrigin(request));
   // Do not attribute canonical/social URLs of a local replica to the reference domain.
   html = html.replaceAll("https://sbwebdesign.ch", siteUrl).replaceAll("https://accalabs.ch", siteUrl);
