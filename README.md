@@ -116,8 +116,10 @@ included in Next.js file tracing for serverless deployment.
 Hobby is intended for personal, non-commercial use; Vercel directs freelancers and
 businesses to Pro ($20/month). Upgrade before using the site for active commercial
 work. A custom domain is optional and is the only expected paid item if kept on the
-free tiers. The site remains `noindex` until reference rights and final copy are
-reviewed.
+free tiers. Indexing is enabled for the production host; the thank-you page and
+Vercel preview deployments remain `noindex`. Submit `/sitemap.xml` in Google Search
+Console to request crawling. Reference rights and final copy/pricing approval remain
+owner responsibilities before promotion.
 
 ## Reference provenance and publication
 
@@ -140,7 +142,10 @@ reference attribution, not a personal/company claim. Verify reuse permission bef
 public/commercial publication. The privacy and project terms describe this build
 and proposed scope; they are not professional legal advice or certification.
 
-Indexing remains disabled through `X-Robots-Tag` and `robots.txt` until publication
-rights and final copy are reviewed. The site is deployed, contact delivery is live,
-and the contact endpoint has a WAF rate limit; the remaining items are deliberate
-launch gates, not missing deployment work.
+Indexing is enabled for production through `robots.txt` and `/sitemap.xml`; the
+thank-you page and Vercel preview deployments remain `noindex`. Project detail URLs
+are server-rendered with their own canonical, title and description, and unknown
+project IDs return 404. Search Console submission and final publication review are
+external/owner steps. The site is deployed, contact delivery is live, and the
+contact endpoint has a WAF rate limit; the remaining items are deliberate launch
+gates, not missing deployment work.

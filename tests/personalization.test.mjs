@@ -50,12 +50,18 @@ test("about page does not render someone else's portrait", async () => {
 });
 
 test("adapted JavaScript remains syntactically valid", async () => {
-  for (const file of await readdir(new URL("../public/site/", import.meta.url))) {
+  const files = await readdir(new URL("../public/site/", import.meta.url));
+  for (const file of files) {
     if (!file.endsWith(".js")) continue;
     const source = await readFile(new URL(`../public/site/${file}`, import.meta.url), "utf8");
     const ast = ts.createSourceFile(file, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.JS);
     assert.equal(ast.parseDiagnostics.length, 0, file);
   }
+  const projectFile = files.find(file => /^project-.*\.js$/.test(file));
+  assert.ok(projectFile, "project module was generated");
+  const project = await readFile(new URL(`../public/site/${projectFile}`, import.meta.url), "utf8");
+  assert.match(project, /querySelector\('link\[rel="canonical"\]'\)/);
+  assert.doesNotMatch(project, /eine Website|Ohne Baukasten|mit Liebe zum Detail/);
 });
 
 test("prices are scoped rupiah offers, not inherited Swiss prices", () => {

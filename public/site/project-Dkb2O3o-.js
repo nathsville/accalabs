@@ -9,10 +9,14 @@ const f = Math.max(0, x), e = u[f], m = e.hero ?? e.image, g = "accalabs", b = e
 document.title = b.length <= 60 ? b : `${e.title} \u2013 ${g}`;
 const h = e.intro;
 document.querySelector("meta[name=\"description\"]")?.setAttribute("content", h);
-const y = location.origin + "/project?p=" + _(e), S = document.createElement("link");
-S.rel = "canonical";
+const y = location.origin + "/project?p=" + _(e);
+let S = document.head.querySelector('link[rel="canonical"]');
+if (!S) {
+    S = document.createElement("link");
+    S.rel = "canonical";
+    document.head.append(S);
+}
 S.href = y;
-document.head.append(S);
 const M = [["og:url", y], ["og:title", document.title], ["og:description", h], ["twitter:title", document.title], ["twitter:description", h]];
 for (const [t, n] of M)
     document.querySelector(`meta[property="${t}"], meta[name="${t}"]`)?.setAttribute("content", n);
@@ -25,7 +29,7 @@ const { built: P } = T();
 function q() { o(".case-head__index").textContent = `${String(f + 1).padStart(2, "0")} / ${String(u.length).padStart(2, "0")}`; const t = o(".case-head__title"); t.setAttribute("aria-label", e.title), t.innerHTML = e.title.split(" ").map(c => `<span class="case-head__word" aria-hidden="true">${[...c].map(d => `<span class="case-head__ch${/[-–]/.test(d) ? " case-head__ch--dash" : ""}"><span>${s(d)}</span></span>`).join("")}</span>`).join(" "); const n = [["Status", e.year]]; if (e.services?.length && n.push(["Services", e.services.join(", ")]), e.tools.length && n.push(["Tools", e.tools.join(", ")]), e.duration && n.push(["Timeline", e.duration]), o(".case-head__meta").innerHTML = n.map(([c, d]) => `<div><dt>${s(c)}</dt><dd>${s(d)}</dd></div>`).join("") + (e.url ? `<div><dt>Live</dt><dd><a href="${s(e.url)}" target="_blank" rel="noopener">Visit website \u2197</a></dd></div>` : ""), l)
     return; const r = t.querySelectorAll(".case-head__ch > span"); a.set(r, { yPercent: 140 }), a.set(".case-head__top, .case-head__meta > div", { y: 24, opacity: 0 }), P.then(() => { a.to(r, { yPercent: 0, duration: 1.1, ease: "expo.out", stagger: .03 }), a.to(".case-head__top, .case-head__meta > div", { y: 0, opacity: 1, duration: .8, ease: "power3.out", stagger: .07, delay: .45 }); }); }
 function R() { const t = o(".shot__img"); t.src = m, t.alt = `Public website preview of ${e.title}`, !l && a.from(".shot__frame", { y: 80, opacity: 0, duration: 1.2, ease: "power3.out", scrollTrigger: { trigger: ".shot", start: "top 85%", once: !0 } }); }
-function B() { const t = e.intro ?? `${e.title}: eine Website, by hand gestaltet und gebaut von accalabs. Ohne Baukasten, ohne Vorlage, mit Liebe zum Detail.`, n = o(".case-intro__text"); n.innerHTML = t.split(" ").map(r => `<span>${s(r)}</span>`).join(" "), !l && a.fromTo(n.children, { opacity: .14 }, { opacity: 1, stagger: .1, ease: "none", scrollTrigger: { trigger: n, start: "top 80%", end: "bottom 50%", scrub: .6 } }); }
+function B() { const t = e.intro ?? `${e.title}: a website designed and built by accalabs, without a template, with attention to detail.`, n = o(".case-intro__text"); n.innerHTML = t.split(" ").map(r => `<span>${s(r)}</span>`).join(" "), !l && a.fromTo(n.children, { opacity: .14 }, { opacity: 1, stagger: .1, ease: "none", scrollTrigger: { trigger: n, start: "top 80%", end: "bottom 50%", scrub: .6 } }); }
 function O() {
     if (!e.story?.length)
         return;

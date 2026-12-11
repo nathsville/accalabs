@@ -4,21 +4,26 @@
 
 - Live at **https://accalabs.vercel.app** from `main`, using Vercel Hobby and the
   Resend Free tier. No custom domain or paid plan is configured.
-- Canonical and Open Graph URLs resolve to the production host. `X-Robots-Tag` and
-  `robots.txt` still block indexing intentionally.
+- Canonical and Open Graph URLs resolve to the production host. Indexing is enabled
+  for production through `robots.txt` and `/sitemap.xml`; `/danke` and Vercel
+  preview deployments remain `noindex`.
+- SEO hardening: the global `X-Robots-Tag` was removed, project detail pages now
+  server-render their canonical/title/description, unknown project IDs return 404,
+  and the sitemap lists eight public pages plus all ten live project URLs.
 - Contact delivery was verified end to end: after normalizing a malformed
   `CONTACT_FROM`, `POST /api/contact` returned **200** and Resend accepted the test
   message. The earlier 503 (unconfigured) and 422 (invalid sender format) responses
   were observed and are handled without reporting false success.
 - Production returns the English site with no leftover German source note. Build,
-  TypeScript check, 19 unit/integrity tests and four HTTP smoke tests pass.
+  TypeScript check, 19 unit/integrity tests and six HTTP smoke tests pass.
 - A Vercel WAF rate-limit rule is live for `POST /api/contact`: five requests per
   IP per ten minutes (fixed window). The Vercel MCP connection could not write
   firewall configuration (403), so the rule was staged and published through the
   authenticated Vercel CLI. Platform DDoS and bot mitigation remain enabled.
 - Still gated before promotion: reference-asset rights review, final copy/price
-  approval, physical-device review, and an optional custom-domain decision.
-  Indexing remains disabled.
+  approval, physical-device review, Search Console submission, and an optional
+  custom-domain decision. Indexing was enabled at the owner's request; that does
+  not clear the rights or copy gates.
 
 ## Tinta Lontara pass — 11 December 2026
 
@@ -86,7 +91,8 @@ delivery configuration was changed by this palette pass.
 
 Still required before promotion: rights review, final copy/price approval, physical
 device testing, and an optional custom domain. Contact-form rate limiting is live.
-The production deployment is live; indexing remains deliberately disabled.
+The production deployment is live and indexing is enabled for production at the
+owner's request; the rights and copy gates remain open.
 
 ## Original baseline audit (before personalization)
 
@@ -120,9 +126,9 @@ The production deployment is live; indexing remains deliberately disabled.
   layout comparisons stable; it is not a frame-by-frame animation timing proof.
 - Full per-frame visual comparisons of every route, WebGL fallback on unsupported
   GPUs, and a real email delivery were not completed.
-- A Vercel production deployment is live, but the site remains `noindex`. Legal
-  copy, reference-asset rights and physical-device checks still require review
-  before promotion; the deployed state is not a claim that those gates are cleared.
+- A Vercel production deployment is live and indexed at the owner's request. Legal
+  copy, reference-asset rights and physical-device checks still require review;
+  indexing does not establish that those gates are cleared.
 
 The original audit also used REA's controlled browser capture (evidence
 `ev_c5de58cac49c6a4d7f3289980e156153b9e9001a032ff85334cac183e44fb943`),

@@ -138,6 +138,17 @@ function personalizeModule(source, file) {
     if (quote !== end) return all;
     return quote === '`' ? '`' + '${location.origin}' + suffix + '`' : `location.origin + ${JSON.stringify(suffix)}`;
   });
+  if (file === "project-Dkb2O3o-.js") {
+    // The server renders one canonical tag. Update it instead of adding a duplicate.
+    output = output.replace(
+      /const y = location\.origin \+ "\/project\?p=" \+ _\(e\), S = document\.createElement\("link"\);\s*S\.rel = "canonical";\s*S\.href = y;\s*document\.head\.append\(S\);/,
+      'const y = location.origin + "/project?p=" + _(e);\nlet S = document.head.querySelector(\'link[rel="canonical"]\');\nif (!S) {\n    S = document.createElement("link");\n    S.rel = "canonical";\n    document.head.append(S);\n}\nS.href = y;',
+    );
+    output = output.replace(
+      "eine Website, by hand gestaltet und gebaut von accalabs. Ohne Baukasten, ohne Vorlage, mit Liebe zum Detail.",
+      "a website designed and built by accalabs, without a template, with attention to detail.",
+    );
+  }
   // The original thank-you view and our local contact adapter share this key.
   output = output.replaceAll("accalabs:sent", "accalabs:sent");
   return applyPalette(output).replaceAll("💙", "· ink green");

@@ -10,12 +10,43 @@ test("all routes return self-contained HTML", async () => {
     assert.match(response.headers.get("content-type"), /text\/html/);
     const html = await response.text();
     assert.match(html, /<main/);
-    assert.match(html, /noindex/);
+    if (route === "/danke") assert.match(html, /name="robots"[^>]*noindex/);
+    else assert.doesNotMatch(html, /noindex/);
     assert.doesNotMatch(html, /<iframe/);
     assert.match(html, /src="\/site\//);
     assert.match(html, /<html lang="en"/);
     assert.match(html, /triputraaditya04@gmail.com/);
   }
+});
+
+test("project pages expose their own canonical and reject unknown projects", async () => {
+  const response = await fetch(`${base}/project?p=superbie`);
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /<link rel="canonical" href="https?:\/\/[^"]+\/project\?p=superbie">/);
+  assert.match(html, /<meta property="og:url" content="https?:\/\/[^"]+\/project\?p=superbie">/);
+  assert.match(html, /<title>[^<]*SuperBie/);
+  assert.doesNotMatch(html, /noindex/);
+  assert.equal((await fetch(`${base}/project?p=not-a-project`)).status, 404);
+});
+
+test("robots and sitemap advertise the indexable production site", async () => {
+  const robots = await fetch(`${base}/robots.txt`);
+  assert.equal(robots.status, 200);
+  assert.match(robots.headers.get("content-type"), /text\/plain/);
+  const robotsText = await robots.text();
+  assert.match(robotsText, /User-Agent: \*/i);
+  assert.match(robotsText, /Allow: \//);
+  assert.doesNotMatch(robotsText, /^Disallow: \/$/m);
+  assert.match(robotsText, /Sitemap: https?:\/\/[^\s]+\/sitemap\.xml/);
+
+  const sitemap = await fetch(`${base}/sitemap.xml`);
+  assert.equal(sitemap.status, 200);
+  assert.match(sitemap.headers.get("content-type"), /xml/);
+  const xml = await sitemap.text();
+  assert.match(xml, /<loc>https?:\/\/[^\s]+\/project\?p=superbie<\/loc>/);
+  assert.doesNotMatch(xml, /\/danke/);
+  assert.doesNotMatch(xml, /\/api\//);
 });
 
 test("unknown routes return 404", async () => {
