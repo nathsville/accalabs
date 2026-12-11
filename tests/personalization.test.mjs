@@ -32,6 +32,15 @@ test("all generated pages use English and the personal brand", async () => {
   }
 });
 
+test("generated pages leave no German source note or UI text behind", async () => {
+  for (const file of await readdir(new URL("../content/pages/", import.meta.url))) {
+    const html = await readFile(new URL(`../content/pages/${file}`, import.meta.url), "utf8");
+    assert.doesNotMatch(html, /Hallo du|Quelltext|Schreib uns|Menü öffnen|Zum Inhalt|Nach oben|[äöüÄÖÜß]/, file);
+  }
+  const index = await readFile(new URL("../content/pages/index.html", import.meta.url), "utf8");
+  assert.match(index, /Hello, source reader/);
+});
+
 test("about page does not render someone else's portrait", async () => {
   const html = await readFile(new URL("../content/pages/about.html", import.meta.url), "utf8");
   const $ = load(html);

@@ -207,6 +207,7 @@ for (const file of await readdir(path.join(root, "reference", "pages"))) {
     $(".hero__kicker > span:first-child").text("Tri Putra Aditya · Fullstack developer");
     $(".hero__word").attr("aria-label", profile.brand);
     $(".hero__claim").html('Built to work.<span class="hero__mark">Made to feel.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12C70 6 120 19 180 19S265 8 296 12"/></svg></span>');
+    $("#hallo").replaceWith(`<template id="hallo">Hello, source reader. If you care how things are built, we will get along. Write to ${profile.email} and mention "view-source".</template>`);
     $(".decide__text").html('A website is a thousand small decisions. I think through each one <span class="decide__key"><svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 6, 120 22, 180 12 S 270 8, 296 14"/></svg>by hand</span>.');
     $(".team__heading").html("One developer.<br>Every detail.");
     $(".team__lede").text(`I am ${profile.shortName}, the developer behind accalabs. ${profile.education}. I connect thoughtful interfaces with useful functionality, and I work directly with you from the first brief to launch.`);
