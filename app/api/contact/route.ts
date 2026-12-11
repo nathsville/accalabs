@@ -62,7 +62,7 @@ export async function POST(request: Request) {
     if (!upstream.ok) {
       const detail = await upstream.text().catch(() => "");
       console.error("Contact delivery failed", upstream.status, detail.slice(0, 500));
-      return reply({ ok: false, error: "Your message could not be sent. Please try again later." }, 502);
+      return reply({ ok: false, error: "Your message could not be sent. Please try again later.", code: `resend_${upstream.status}` }, 502);
     }
     return reply({ ok: true });
   } catch (error) {
